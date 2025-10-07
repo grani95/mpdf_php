@@ -1,0 +1,17 @@
+{
+    "name": "hp/xxx",
+    "autoload": {
+        "psr-4": {
+            "Hp\\Xxx\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "grani95",
+            "email": "granialmagory@gmail.com"
+        }
+    ],
+    "require": {
+        "mpdf/mpdf": "^8.2"
+    }
+}
